@@ -7,6 +7,33 @@ Context-Learning-Data-Analysis@ccf670e) and the original pipeline: SPM12 **r6906
 [PATCHES.md](PATCHES.md). What does and does not reproduce is listed under
 [Known discrepancies](#known-discrepancies--deviations).
 
+## Docker Hub image (this `repro-docker` branch)
+
+The container is published on Docker Hub. It is the same image as `code/containers/con-repro.{tar,sif}` in the OpenNeuro dataset.
+
+| | |
+|---|---|
+| image | [`docker.io/tomovm/con-repro`](https://hub.docker.com/r/tomovm/con-repro) |
+| tags | [`6f5a47c`](https://hub.docker.com/r/tomovm/con-repro/tags?name=6f5a47c) (built from commit 6f5a47c), `latest` |
+| digest | `sha256:5c7cb4229bdcee118141a507ab8a96020ad7157ac95d64ee7daa61d6a051376d` |
+| pin | `docker.io/tomovm/con-repro@sha256:5c7cb4229bdcee118141a507ab8a96020ad7157ac95d64ee7daa61d6a051376d` |
+
+The image contains the MathWorks MATLAB Runtime, which has its own licence (see [Licensing](#licensing)). It starts only if **you** accept that licence with `AGREE_TO_MATLAB_RUNTIME_LICENSE=yes`.
+```bash
+docker pull docker.io/tomovm/con-repro:6f5a47c                       # or pin: docker pull docker.io/tomovm/con-repro@sha256:5c7cb4229bdcee118141a507ab8a96020ad7157ac95d64ee7daa61d6a051376d
+mkdir -p out
+# figures from the cached (tier A) artifacts baked into the image (minutes; Table 2 needs tier B, below)
+docker run --rm -e AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -v $PWD/out:/out docker.io/tomovm/con-repro:6f5a47c all_figures
+docker run --rm -e AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -v $PWD/out:/out docker.io/tomovm/con-repro:6f5a47c check
+# with the OpenNeuro dataset (raw BIDS at its root; tier B found at derivatives/con-repro automatically)
+docker run --rm -e AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -v /path/to/ds00XXXX:/data/bids:ro -v $PWD/out:/out docker.io/tomovm/con-repro:6f5a47c bic
+docker run --rm -e AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -v /path/to/ds00XXXX:/data/bids:ro -v $PWD/out:/out docker.io/tomovm/con-repro:6f5a47c all_figures
+# Apptainer / Singularity
+apptainer pull con-repro_6f5a47c.sif docker://docker.io/tomovm/con-repro:6f5a47c
+apptainer run --env AGREE_TO_MATLAB_RUNTIME_LICENSE=yes --bind /path/to/ds00XXXX:/data/bids:ro,$PWD/out:/out con-repro_6f5a47c.sif all_figures
+```
+The stages are listed under [Tier B/C (from raw)](#tier-bc-from-raw). The primary, self-contained route is still the OpenNeuro dataset, described in the next section.
+
 ## How to reproduce
 
 ### Primary path: the OpenNeuro dataset (self-contained)
