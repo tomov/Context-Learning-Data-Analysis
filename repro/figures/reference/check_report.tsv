@@ -1,0 +1,80 @@
+status	key	expected	observed	tol	op	source	note
+PASS	fig3.stats_learning.pilot_mean_second_half_corr	91.2	91.2222	0.05	abs	paper Results, Behavior	pilot accuracy % (2nd half of training)
+PASS	fig3.stats_learning.pilot_sem_second_half_corr	2.5	2.45927	0.05	abs	paper Results	pilot SEM %
+PASS	fig3.stats_learning.pilot_t_tstat	16.8	16.762	0.05	abs	paper Results	t9
+PASS	fig3.stats_learning.pilot_t_df	9	9	0	abs	paper Results	
+PASS	fig3.stats_learning.pilot_t_p	1e-07	4.28464e-08	0	le	paper Results	p < 1e-7
+PASS	fig3.stats_learning.fmri_mean_second_half_corr	92.7	92.6667	0.05	abs	paper Results	fMRI accuracy %
+PASS	fig3.stats_learning.fmri_sem_second_half_corr	1.7	1.70502	0.05	abs	paper Results	fMRI SEM %
+PASS	fig3.stats_learning.fmri_t_tstat	25	25.0242	0.05	abs	paper Results	t19
+PASS	fig3.stats_learning.fmri_t_df	19	19	0	abs	paper Results	
+PASS	fig3.stats_learning.fmri_t_p	1e-15	5.23257e-16	0	le	paper Results	p < 1e-15
+PASS	fig4.stats_generalization.irr_t_tstat	9.51	9.51056	0.005	abs	paper Results	irrelevant context x3, t38
+PASS	fig4.stats_generalization.irr_t_df	38	38	0	abs	paper Results	
+PASS	fig4.stats_generalization.irr_t_p	1e-10	1.35144e-11	0	le	paper Results	
+PASS	fig4.stats_generalization.mod_t_tstat	9.01	9.00548	0.005	abs	paper Results	modulatory, t38
+PASS	fig4.stats_generalization.mod_t_p	1e-10	5.77221e-11	0	le	paper Results	
+PASS	fig4.stats_generalization.add_t_tstat	11.1	11.1415	0.05	abs	paper Results	irrelevant cue, t38
+PASS	fig4.stats_generalization.add_t_p	1e-12	1.5568e-13	0	le	paper Results	
+PASS	fig4.model_vs_fmri_r	0.97	0.974981	0.005	abs	paper Results / Table 1	full model vs fMRI test choices
+PASS	fig4.model_vs_fmri_p	1e-07	7.40256e-08	0	le	paper Results	
+PASS	tab1.models.3.params.1	0.0157	0.0157416	5e-05	abs	paper Table 1	M1,M2,M3 param 1
+PASS	tab1.models.3.params.2	2.6849	2.68488	5e-05	abs	paper Table 1	M1,M2,M3 param 2
+PASS	tab1.models.3.params.3	7.5724e-05	7.57236e-05	3.7862e-08	abs	paper Table 1	M1,M2,M3 param 3
+PASS	tab1.models.3.params.4	0.2382	0.238208	5e-05	abs	paper Table 1	M1,M2,M3 param 4
+PASS	tab1.models.3.pxp	0.884	0.883966	5e-05	abs	paper Table 1	M1,M2,M3 PXP
+PASS	tab1.models.3.r	0.97	0.974981	0.005	abs	paper Table 1	M1,M2,M3 r
+PASS	tab1.models.3.p	1e-07	7.40256e-08	0	le	paper Table 1	M1,M2,M3 p < 1e-7
+PASS	tab1.models.5.params.1	0.0079	0.00787003	5e-05	abs	paper Table 1	M1 param 1
+PASS	tab1.models.5.params.2	1.9441	1.94414	5e-05	abs	paper Table 1	M1 param 2
+PASS	tab1.models.5.params.3	1.334e-05	1.33401e-05	6.67e-09	abs	paper Table 1	M1 param 3
+PASS	tab1.models.5.params.4	0.2641	0.264088	5e-05	abs	paper Table 1	M1 param 4
+PASS	tab1.models.5.pxp	0.0013	0.00134713	5e-05	abs	paper Table 1	M1 PXP
+PASS	tab1.models.5.r	0.61	0.611246	0.005	abs	paper Table 1	M1 r
+PASS	tab1.models.5.p	0.0347	0.0347125	5e-05	abs	paper Table 1	M1 p
+PASS	tab1.models.6.params.1	0.057	0.0570084	5e-05	abs	paper Table 1	M2 param 1
+PASS	tab1.models.6.params.2	2.5302	2.53016	5e-05	abs	paper Table 1	M2 param 2
+PASS	tab1.models.6.params.3	1.3049e-09	1.30495e-09	6.5245e-13	abs	paper Table 1	M2 param 3
+PASS	tab1.models.6.params.4	0.3282	0.328247	5e-05	abs	paper Table 1	M2 param 4
+PASS	tab1.models.6.pxp	0.0017	0.00168466	5e-05	abs	paper Table 1	M2 PXP
+PASS	tab1.models.6.r	0.73	0.725587	0.005	abs	paper Table 1	M2 r
+PASS	tab1.models.6.p	0.0076	0.00756141	5e-05	abs	paper Table 1	M2 p
+PASS	tab1.models.7.params.1	0.0111	0.0110507	5e-05	abs	paper Table 1	M3 param 1
+PASS	tab1.models.7.params.2	1.5085	1.50846	5e-05	abs	paper Table 1	M3 param 2
+PASS	tab1.models.7.params.3	3.861e-11	3.86096e-11	1.9305e-14	abs	paper Table 1	M3 param 3
+PASS	tab1.models.7.params.4	0.1722	0.172153	5e-05	abs	paper Table 1	M3 param 4
+PASS	tab1.models.7.pxp	0.0003	0.00033052	5e-05	abs	paper Table 1	M3 PXP
+PASS	tab1.models.7.r	0.59	0.587219	0.005	abs	paper Table 1	M3 r
+PASS	tab1.models.7.p	0.0447	0.0446972	5e-05	abs	paper Table 1	M3 p
+PASS	tab1.models.2.params.1	0.8888	0.888829	5e-05	abs	paper Table 1	Simple RL param 1
+PASS	tab1.models.2.params.2	2.3983	2.3983	5e-05	abs	paper Table 1	Simple RL param 2
+PASS	tab1.models.2.params.3	0.3188	0.318849	5e-05	abs	paper Table 1	Simple RL param 3
+PASS	tab1.models.2.pxp	0.0027	0.00274621	5e-05	abs	paper Table 1	Simple RL PXP
+PASS	tab1.models.2.r	0.73	0.725587	0.005	abs	paper Table 1	Simple RL r
+PASS	tab1.models.2.p	0.0076	0.00756141	5e-05	abs	paper Table 1	Simple RL p
+PASS	tab1.models.4.params.1	0.5579	0.557904	5e-05	abs	paper Table 1	RL generalization param 1
+PASS	tab1.models.4.params.2	2.3777	2.37773	5e-05	abs	paper Table 1	RL generalization param 2
+PASS	tab1.models.4.params.3	0.2175	0.217483	5e-05	abs	paper Table 1	RL generalization param 3
+PASS	tab1.models.4.pxp	0.0004	0.000357483	5e-05	abs	paper Table 1	RL generalization PXP
+PASS	tab1.models.4.r	0.88	0.881426	0.005	abs	paper Table 1	RL generalization r
+PASS	tab1.models.4.p	0.0002	0.000150791	5e-05	abs	paper Table 1	RL generalization p
+PASS	tab1.models.1.params.1	0.8397	0.839725	5e-05	abs	paper Table 1	RL clustering param 1
+PASS	tab1.models.1.params.2	2.4166	2.41661	5e-05	abs	paper Table 1	RL clustering param 2
+PASS	tab1.models.1.params.3	1.3963	1.39634	5e-05	abs	paper Table 1	RL clustering param 3
+PASS	tab1.models.1.params.4	0.2624	0.262441	5e-05	abs	paper Table 1	RL clustering param 4
+PASS	tab1.models.1.pxp	0.1096	0.109568	5e-05	abs	paper Table 1	RL clustering PXP
+PASS	tab1.models.1.r	0.98	0.978077	0.005	abs	paper Table 1	RL clustering r
+PASS	tab1.models.1.p	1e-07	3.84419e-08	0	le	paper Table 1	RL clustering p < 1e-7
+KNOWN	tab2.glms.1.pxp	0.4009	0.226122	5e-05	abs	paper Table 2	[known] GLM 1 PXP; per-subject GLM winners differ (README, diag_tab2)
+KNOWN	tab2.glms.2.pxp	0.0993	0.238598	5e-05	abs	paper Table 2	[known] GLM 2 PXP; per-subject GLM winners differ (README, diag_tab2)
+KNOWN	tab2.glms.3.pxp	0.4006	0.316772	5e-05	abs	paper Table 2	[known] GLM 3 PXP; per-subject GLM winners differ (README, diag_tab2)
+KNOWN	tab2.glms.4.pxp	0.0992	0.218508	5e-05	abs	paper Table 2	[known] GLM 4 PXP; per-subject GLM winners differ (README, diag_tab2)
+KNOWN	tab3.min_cluster_extent	211	250	0	abs	paper Table 3 legend	[known] min significant cluster extent, GLM 1 KL_structures; size of the smallest surviving cluster of the map (README, diag_extent)
+KNOWN	tab4.min_cluster_extent	195	182	0	abs	paper Table 4 legend	[known] min significant cluster extent, GLM 3 KL_clusters; size of the smallest surviving cluster of the map (README, diag_extent)
+PASS	fig6.roi3.r	0.58	0.582033	0.005	abs	paper Fig 6B / Table 5	L inferior parietal gyrus
+PASS	fig6.roi3.p	0.007	0.00709486	0.0005	abs	paper Fig 6B / Table 5	
+PASS	fig6.roi5.r	0.66	0.657137	0.005	abs	paper Fig 6C / Table 5	R anterior insula
+PASS	fig6.roi5.p	0.002	0.00164331	0.0005	abs	paper Fig 6C / Table 5	
+PASS	tab5.published.3.p_adj	0.042	0.0418212	0.0005	abs	paper Table 5	Sidak 1-(1-p)^6 (paper says Bonferroni)
+PASS	tab5.published.5.p_adj	0.01	0.00981943	0.0005	abs	paper Table 5	
+KNOWN	tab5.min_cluster_extent	253	177	10	abs	paper Table 5 legend	[known] approximate; read from smallest reported cluster; size of the smallest surviving cluster of the map (README, diag_extent)

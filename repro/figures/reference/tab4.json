@@ -1,0 +1,148 @@
+{
+  "rows": [
+    {
+      "sign": "Positive",
+      "region": "Cerebellum (L)",
+      "BA": "",
+      "extent": 1494,
+      "t": 9.01884651184082,
+      "x": -6,
+      "y": -80,
+      "z": -30
+    },
+    {
+      "sign": "",
+      "region": "Precentral gyrus (L)",
+      "BA": "6",
+      "extent": 1678,
+      "t": 8.90262508392334,
+      "x": -52,
+      "y": 10,
+      "z": 42
+    },
+    {
+      "sign": "",
+      "region": "Middle frontal gyrus (R)",
+      "BA": "9",
+      "extent": 2008,
+      "t": 8.2656068801879883,
+      "x": 36,
+      "y": 10,
+      "z": 48
+    },
+    {
+      "sign": "",
+      "region": "Supplementary motor area (L)",
+      "BA": "6",
+      "extent": 1222,
+      "t": 7.8946700096130371,
+      "x": -6,
+      "y": 10,
+      "z": 52
+    },
+    {
+      "sign": "",
+      "region": "Inferior parietal gyrus, excluding supramarginal and angular gyri (R)",
+      "BA": "40",
+      "extent": 2241,
+      "t": 7.5367002487182617,
+      "x": 36,
+      "y": -52,
+      "z": 46
+    },
+    {
+      "sign": "",
+      "region": "Middle frontal gyrus (L)",
+      "BA": "10",
+      "extent": 917,
+      "t": 7.502284049987793,
+      "x": -38,
+      "y": 58,
+      "z": 6
+    },
+    {
+      "sign": "",
+      "region": "Middle temporal gyrus (R)",
+      "BA": "20",
+      "extent": 612,
+      "t": 7.1049628257751465,
+      "x": 64,
+      "y": -34,
+      "z": -14
+    },
+    {
+      "sign": "",
+      "region": "Insula (R)",
+      "BA": "47",
+      "extent": 251,
+      "t": 6.7468476295471191,
+      "x": 28,
+      "y": 24,
+      "z": -8
+    },
+    {
+      "sign": "",
+      "region": "Inferior parietal gyrus, excluding supramarginal and angular gyri (L)",
+      "BA": "7",
+      "extent": 1327,
+      "t": 6.7061934471130371,
+      "x": -28,
+      "y": -58,
+      "z": 46
+    },
+    {
+      "sign": "",
+      "region": "Cerebellum (R)",
+      "BA": "",
+      "extent": 431,
+      "t": 6.5148768424987793,
+      "x": 30,
+      "y": -64,
+      "z": -38
+    },
+    {
+      "sign": "",
+      "region": "Middle frontal gyrus (R)",
+      "BA": "46",
+      "extent": 939,
+      "t": 6.4760971069335938,
+      "x": 40,
+      "y": 56,
+      "z": -6
+    },
+    {
+      "sign": "",
+      "region": "Middle temporal gyrus (L)",
+      "BA": "21",
+      "extent": 528,
+      "t": 5.4387235641479492,
+      "x": -56,
+      "y": -36,
+      "z": -4
+    },
+    {
+      "sign": "",
+      "region": "Cerebellum (R)",
+      "BA": "18",
+      "extent": 273,
+      "t": 5.245262622833252,
+      "x": 24,
+      "y": -86,
+      "z": -20
+    },
+    {
+      "sign": "",
+      "region": "Precuneus (R)",
+      "BA": "7",
+      "extent": 182,
+      "t": 4.8451356887817383,
+      "x": 2,
+      "y": -62,
+      "z": 42
+    }
+  ],
+  "min_cluster_extent": 182,
+  "latex": "bspm_extract_clusters(/n/netscratch/gershman_lab/Everyone/mtomov13/repro/CON/glmOutput/model162/con3/spmT_0001.nii, 0.001000, +/-, 0.050000, 20, 1)\n  Columns 1 through 5\n\n    {'Positive'}    {'Cerebelum_Crus2_L'}    {[1494]}    {[9.0188]}    {[ -6]}\n    {0x0 double}    {'Precentral_L'     }    {[1678]}    {[8.9026]}    {[-52]}\n    {0x0 double}    {'Frontal_Mid_2_R'  }    {[2008]}    {[8.2656]}    {[ 36]}\n    {0x0 double}    {'Supp_Motor_Area_L'}    {[1222]}    {[7.8947]}    {[ -6]}\n    {0x0 double}    {'Parietal_Inf_R'   }    {[2241]}    {[7.5367]}    {[ 36]}\n    {0x0 double}    {'Frontal_Mid_2_L'  }    {[ 917]}    {[7.5023]}    {[-38]}\n    {0x0 double}    {'Temporal_Mid_R'   }    {[ 612]}    {[7.1050]}    {[ 64]}\n    {0x0 double}    {'Insula_R'         }    {[ 251]}    {[6.7468]}    {[ 28]}\n    {0x0 double}    {'Parietal_Inf_L'   }    {[1327]}    {[6.7062]}    {[-28]}\n    {0x0 double}    {'Cerebelum_Crus1_R'}    {[ 431]}    {[6.5149]}    {[ 30]}\n    {0x0 double}    {'Frontal_Mid_2_R'  }    {[ 939]}    {[6.4761]}    {[ 40]}\n    {0x0 double}    {'Temporal_Mid_L'   }    {[ 528]}    {[5.4387]}    {[-56]}\n    {0x0 double}    {'Cerebelum_Crus1_R'}    {[ 273]}    {[5.2453]}    {[ 24]}\n    {0x0 double}    {'Precuneus_R'      }    {[ 182]}    {[4.8451]}    {[  2]}\n\n  Columns 6 through 7\n\n    {[-80]}    {[-30]}\n    {[ 10]}    {[ 42]}\n    {[ 10]}    {[ 48]}\n    {[ 10]}    {[ 52]}\n    {[-52]}    {[ 46]}\n    {[ 58]}    {[  6]}\n    {[-34]}    {[-14]}\n    {[ 24]}    {[ -8]}\n    {[-58]}    {[ 46]}\n    {[-64]}    {[-38]}\n    {[ 56]}    {[ -6]}\n    {[-36]}    {[ -4]}\n    {[-86]}    {[-20]}\n    {[-62]}    {[ 42]}\n\nPositive & Cerebellum (L) &  & 1494 & 9.019 & -6 -80 -30 \\\\\n & Precentral gyrus (L) & 6 & 1678 & 8.903 & -52 10 42 \\\\\n & Middle frontal gyrus (R) & 9 & 2008 & 8.266 & 36 10 48 \\\\\n & Supplementary motor area (L) & 6 & 1222 & 7.895 & -6 10 52 \\\\\n & Inferior parietal gyrus, excluding supramarginal and angular gyri (R) & 40 & 2241 & 7.537 & 36 -52 46 \\\\\n & Middle frontal gyrus (L) & 10 & 917 & 7.502 & -38 58 6 \\\\\n & Middle temporal gyrus (R) & 20 & 612 & 7.105 & 64 -34 -14 \\\\\n & Insula (R) & 47 & 251 & 6.747 & 28 24 -8 \\\\\n & Inferior parietal gyrus, excluding supramarginal and angular gyri (L) & 7 & 1327 & 6.706 & -28 -58 46 \\\\\n & Cerebellum (R) &  & 431 & 6.515 & 30 -64 -38 \\\\\n & Middle frontal gyrus (R) & 46 & 939 & 6.476 & 40 56 -6 \\\\\n & Middle temporal gyrus (L) & 21 & 528 & 5.439 & -56 -36 -4 \\\\\n & Cerebellum (R) & 18 & 273 & 5.245 & 24 -86 -20 \\\\\n & Precuneus (R) & 7 & 182 & 4.845 & 2 -62 42 \\\\\n",
+  "generated": "2026-12-16T09:07:57",
+  "behav_source": "bids"
+}

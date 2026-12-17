@@ -1,0 +1,11 @@
+deps/
+derivatives/
+figures/*
+!figures/reference/
+mccout/
+docker/*.tar
+docker/*.sif
+*.asv
+.DS_Store
+.claude/
+mccout.new/

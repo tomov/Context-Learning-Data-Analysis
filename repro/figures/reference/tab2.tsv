@@ -1,0 +1,5 @@
+paper_glm	code_glm	model	pxp
+GLM 1	163	M1, M2, M3	0.2261
+GLM 2	165	M1, M2, M3	0.2386
+GLM 3	162	RL + clustering	0.3168
+GLM 4	161	RL + clustering, RL	0.2185

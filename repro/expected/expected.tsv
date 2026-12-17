@@ -1,0 +1,81 @@
+key	expected	tol	op	source	note
+# tab1.models.N indexes the row order of show_figure(tab:models): 1 RL+clustering, 2 RL, 3 M1M2M3, 4 RL+generalization, 5 M1, 6 M2, 7 M3
+fig3.stats_learning.pilot_mean_second_half_corr	91.2	0.05	abs	paper Results, Behavior	pilot accuracy % (2nd half of training)
+fig3.stats_learning.pilot_sem_second_half_corr	2.5	0.05	abs	paper Results	pilot SEM %
+fig3.stats_learning.pilot_t_tstat	16.8	0.05	abs	paper Results	t9
+fig3.stats_learning.pilot_t_df	9	0	abs	paper Results	
+fig3.stats_learning.pilot_t_p	1e-07	0	le	paper Results	p < 1e-7
+fig3.stats_learning.fmri_mean_second_half_corr	92.7	0.05	abs	paper Results	fMRI accuracy %
+fig3.stats_learning.fmri_sem_second_half_corr	1.7	0.05	abs	paper Results	fMRI SEM %
+fig3.stats_learning.fmri_t_tstat	25.0	0.05	abs	paper Results	t19
+fig3.stats_learning.fmri_t_df	19	0	abs	paper Results	
+fig3.stats_learning.fmri_t_p	1e-15	0	le	paper Results	p < 1e-15
+fig4.stats_generalization.irr_t_tstat	9.51	0.005	abs	paper Results	irrelevant context x3, t38
+fig4.stats_generalization.irr_t_df	38	0	abs	paper Results	
+fig4.stats_generalization.irr_t_p	1e-10	0	le	paper Results	
+fig4.stats_generalization.mod_t_tstat	9.01	0.005	abs	paper Results	modulatory, t38
+fig4.stats_generalization.mod_t_p	1e-10	0	le	paper Results	
+fig4.stats_generalization.add_t_tstat	11.1	0.05	abs	paper Results	irrelevant cue, t38
+fig4.stats_generalization.add_t_p	1e-12	0	le	paper Results	
+fig4.model_vs_fmri_r	0.97	0.005	abs	paper Results / Table 1	full model vs fMRI test choices
+fig4.model_vs_fmri_p	1e-07	0	le	paper Results	
+tab1.models.3.params.1	0.0157	5e-05	abs	paper Table 1	M1,M2,M3 param 1
+tab1.models.3.params.2	2.6849	5e-05	abs	paper Table 1	M1,M2,M3 param 2
+tab1.models.3.params.3	7.5724e-05	3.7862e-08	abs	paper Table 1	M1,M2,M3 param 3
+tab1.models.3.params.4	0.2382	5e-05	abs	paper Table 1	M1,M2,M3 param 4
+tab1.models.3.pxp	0.884	5e-05	abs	paper Table 1	M1,M2,M3 PXP
+tab1.models.3.r	0.97	0.005	abs	paper Table 1	M1,M2,M3 r
+tab1.models.3.p	1e-07	0	le	paper Table 1	M1,M2,M3 p < 1e-7
+tab1.models.5.params.1	0.0079	5e-05	abs	paper Table 1	M1 param 1
+tab1.models.5.params.2	1.9441	5e-05	abs	paper Table 1	M1 param 2
+tab1.models.5.params.3	1.334e-05	6.6699999999999995e-09	abs	paper Table 1	M1 param 3
+tab1.models.5.params.4	0.2641	5e-05	abs	paper Table 1	M1 param 4
+tab1.models.5.pxp	0.0013	5e-05	abs	paper Table 1	M1 PXP
+tab1.models.5.r	0.61	0.005	abs	paper Table 1	M1 r
+tab1.models.5.p	0.0347	5e-05	abs	paper Table 1	M1 p
+tab1.models.6.params.1	0.057	5e-05	abs	paper Table 1	M2 param 1
+tab1.models.6.params.2	2.5302	5e-05	abs	paper Table 1	M2 param 2
+tab1.models.6.params.3	1.3049e-09	6.5245e-13	abs	paper Table 1	M2 param 3
+tab1.models.6.params.4	0.3282	5e-05	abs	paper Table 1	M2 param 4
+tab1.models.6.pxp	0.0017	5e-05	abs	paper Table 1	M2 PXP
+tab1.models.6.r	0.73	0.005	abs	paper Table 1	M2 r
+tab1.models.6.p	0.0076	5e-05	abs	paper Table 1	M2 p
+tab1.models.7.params.1	0.0111	5e-05	abs	paper Table 1	M3 param 1
+tab1.models.7.params.2	1.5085	5e-05	abs	paper Table 1	M3 param 2
+tab1.models.7.params.3	3.861e-11	1.9305000000000003e-14	abs	paper Table 1	M3 param 3
+tab1.models.7.params.4	0.1722	5e-05	abs	paper Table 1	M3 param 4
+tab1.models.7.pxp	0.0003	5e-05	abs	paper Table 1	M3 PXP
+tab1.models.7.r	0.59	0.005	abs	paper Table 1	M3 r
+tab1.models.7.p	0.0447	5e-05	abs	paper Table 1	M3 p
+tab1.models.2.params.1	0.8888	5e-05	abs	paper Table 1	Simple RL param 1
+tab1.models.2.params.2	2.3983	5e-05	abs	paper Table 1	Simple RL param 2
+tab1.models.2.params.3	0.3188	5e-05	abs	paper Table 1	Simple RL param 3
+tab1.models.2.pxp	0.0027	5e-05	abs	paper Table 1	Simple RL PXP
+tab1.models.2.r	0.73	0.005	abs	paper Table 1	Simple RL r
+tab1.models.2.p	0.0076	5e-05	abs	paper Table 1	Simple RL p
+tab1.models.4.params.1	0.5579	5e-05	abs	paper Table 1	RL generalization param 1
+tab1.models.4.params.2	2.3777	5e-05	abs	paper Table 1	RL generalization param 2
+tab1.models.4.params.3	0.2175	5e-05	abs	paper Table 1	RL generalization param 3
+tab1.models.4.pxp	0.0004	5e-05	abs	paper Table 1	RL generalization PXP
+tab1.models.4.r	0.88	0.005	abs	paper Table 1	RL generalization r
+tab1.models.4.p	0.0002	5e-05	abs	paper Table 1	RL generalization p
+tab1.models.1.params.1	0.8397	5e-05	abs	paper Table 1	RL clustering param 1
+tab1.models.1.params.2	2.4166	5e-05	abs	paper Table 1	RL clustering param 2
+tab1.models.1.params.3	1.3963	5e-05	abs	paper Table 1	RL clustering param 3
+tab1.models.1.params.4	0.2624	5e-05	abs	paper Table 1	RL clustering param 4
+tab1.models.1.pxp	0.1096	5e-05	abs	paper Table 1	RL clustering PXP
+tab1.models.1.r	0.98	0.005	abs	paper Table 1	RL clustering r
+tab1.models.1.p	1e-07	0	le	paper Table 1	RL clustering p < 1e-7
+tab2.glms.1.pxp	0.4009	5e-05	abs	paper Table 2	[known] GLM 1 PXP; per-subject GLM winners differ (README, diag_tab2)
+tab2.glms.2.pxp	0.0993	5e-05	abs	paper Table 2	[known] GLM 2 PXP; per-subject GLM winners differ (README, diag_tab2)
+tab2.glms.3.pxp	0.4006	5e-05	abs	paper Table 2	[known] GLM 3 PXP; per-subject GLM winners differ (README, diag_tab2)
+tab2.glms.4.pxp	0.0992	5e-05	abs	paper Table 2	[known] GLM 4 PXP; per-subject GLM winners differ (README, diag_tab2)
+tab3.min_cluster_extent	211	0	abs	paper Table 3 legend	[known] min significant cluster extent, GLM 1 KL_structures; size of the smallest surviving cluster of the map (README, diag_extent)
+tab4.min_cluster_extent	195	0	abs	paper Table 4 legend	[known] min significant cluster extent, GLM 3 KL_clusters; size of the smallest surviving cluster of the map (README, diag_extent)
+fig6.roi3.r	0.58	0.005	abs	paper Fig 6B / Table 5	L inferior parietal gyrus
+fig6.roi3.p	0.007	0.0005	abs	paper Fig 6B / Table 5	
+fig6.roi5.r	0.66	0.005	abs	paper Fig 6C / Table 5	R anterior insula
+fig6.roi5.p	0.002	0.0005	abs	paper Fig 6C / Table 5	
+tab5.published.3.p_adj	0.042	0.0005	abs	paper Table 5	Sidak 1-(1-p)^6 (paper says Bonferroni)
+tab5.published.5.p_adj	0.01	0.0005	abs	paper Table 5	
+tab5.min_cluster_extent	253	10	abs	paper Table 5 legend	[known] approximate; read from smallest reported cluster; size of the smallest surviving cluster of the map (README, diag_extent)

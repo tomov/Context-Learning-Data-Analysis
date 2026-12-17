@@ -1,0 +1,21 @@
+file	size_bytes	sha256	produced_by	used_by
+model163_con1/mask.nii.gz	12383	66411ae0848f5389884e56ff4efcc072c2855a4de6d1ac246272740e08867637	repro group 163	Fig 5, Tables 3/4
+model163_con1/SPM.mat	795816	3f295defe608cd61560d579386d2feaa2d60e34995acec810a324d1496d72d67	repro group 163	Fig 5, Tables 3/4
+model163_con1/spmT_0001.nii.gz	823876	c7aa1a58d34c773664241bc5818221060712d7d699a9e2be1d04d5d2cdabffbe	repro group 163	Fig 5, Tables 3/4
+model163_con2/mask.nii.gz	12383	0fe117f2c4d253d417a66771caaeba50fd95ee2ceb0cb160f2ee70640d9d60e5	repro group 163	Fig 5, Tables 3/4
+model163_con2/SPM.mat	795616	b7edfb6414716ee3a67e58a955615f752c04997ffc5c2c2092c0afc313755d83	repro group 163	Fig 5, Tables 3/4
+model163_con2/spmT_0001.nii.gz	818861	2ce11378ff6dab2884732ec1931a2279a8bd33230212d20e4729fe27aef1e490	repro group 163	Fig 5, Tables 3/4
+model163_con3/mask.nii.gz	12383	2041d24baee3ade6918c5faa925cd4774939e125c3723361c5fb94559f08da12	repro group 163	Fig 5, Tables 3/4
+model163_con3/SPM.mat	796416	d20ec93292549dca94306837738fa216f4940ddcff910ae8ea0937d496fe259c	repro group 163	Fig 5, Tables 3/4
+model163_con3/spmT_0001.nii.gz	823745	a2ffadf72a0c9b3db18b9cb3bf88a6cf54d5f7dfda9959e50ddf7491aff3f968	repro group 163	Fig 5, Tables 3/4
+model162_con1/mask.nii.gz	12383	48b50b85ef869a122ae7ee31c0db661d485473ca1697d5a193d389f8e8f90ac3	repro group 162	Fig 5, Tables 3/4
+model162_con1/SPM.mat	795656	f59a7eb1a1eca0a687ba00a26cd8c7b71f496223b839f4a39598bd76a8060338	repro group 162	Fig 5, Tables 3/4
+model162_con1/spmT_0001.nii.gz	820584	e8db704c193a0992d9cbf174d2290bebab2b4b60eb94caec0ccdbed4b10246e5	repro group 162	Fig 5, Tables 3/4
+model162_con2/mask.nii.gz	12383	f0e58a6c6506b596ac1132eb731c739be584b9a6a8b1c472b7a25ed11bdb7863	repro group 162	Fig 5, Tables 3/4
+model162_con2/SPM.mat	795256	8a2908bb0e062d86fd890cc40def3ee73828509feef6b20506ee82ca6bebf155	repro group 162	Fig 5, Tables 3/4
+model162_con2/spmT_0001.nii.gz	821786	ec8df925cb04d8d45c74fc5172cfe0cfec432dd5be04b746ce524cc6d7f05733	repro group 162	Fig 5, Tables 3/4
+model162_con3/mask.nii.gz	12383	a2ea1bc8e2169102bf7acd611e478bbc5caaf54a73f8249cb6339f6dee127a8d	repro group 162	Fig 5, Tables 3/4
+model162_con3/SPM.mat	796016	0c6cba10843fe36bf9386dde74728e3b62d494bdb872b49cb6c391d209e31532	repro group 162	Fig 5, Tables 3/4
+model162_con3/spmT_0001.nii.gz	822978	120d19b9e0c014c41b41c5aa4804bdd93267d95725b0b5d5e9c2758e4c32326e	repro group 162	Fig 5, Tables 3/4
+rsa/searchlight_tmap_posterior_feedback_onset.nii.gz	814976	002c8cfd9ddb022321687e8187abb407ac3df8c575b7cd77bdd96eac2c3ee632	repro rsa_show	Fig 6A, Table 5
+group_mask.nii.gz	12383	48b50b85ef869a122ae7ee31c0db661d485473ca1697d5a193d389f8e8f90ac3	repro group 163	betas/RSA/BIC

@@ -1,0 +1,158 @@
+{
+  "rows": [
+    {
+      "sign": "Positive",
+      "region": "Middle frontal gyrus (R)",
+      "BA": "9",
+      "extent": 1577,
+      "t": 10.675738334655762,
+      "x": 46,
+      "y": 14,
+      "z": 50
+    },
+    {
+      "sign": "",
+      "region": "Middle frontal gyrus (L)",
+      "BA": "46",
+      "extent": 659,
+      "t": 8.082951545715332,
+      "x": -40,
+      "y": 58,
+      "z": 10
+    },
+    {
+      "sign": "",
+      "region": "IFG pars triangularis (L)",
+      "BA": "48",
+      "extent": 513,
+      "t": 7.4801783561706543,
+      "x": -40,
+      "y": 24,
+      "z": 28
+    },
+    {
+      "sign": "",
+      "region": "Angular gyrus (R)",
+      "BA": "39",
+      "extent": 2022,
+      "t": 6.5842556953430176,
+      "x": 54,
+      "y": -58,
+      "z": 30
+    },
+    {
+      "sign": "",
+      "region": "Superior frontal gyrus, dorsolateral (R)",
+      "BA": "10",
+      "extent": 1216,
+      "t": 6.5436482429504395,
+      "x": 34,
+      "y": 62,
+      "z": 0
+    },
+    {
+      "sign": "",
+      "region": "",
+      "BA": "",
+      "extent": 426,
+      "t": 6.0849614143371582,
+      "x": 2,
+      "y": 36,
+      "z": 46
+    },
+    {
+      "sign": "",
+      "region": "Angular gyrus (L)",
+      "BA": "39",
+      "extent": 809,
+      "t": 5.74849271774292,
+      "x": -42,
+      "y": -68,
+      "z": 50
+    },
+    {
+      "sign": "",
+      "region": "Middle temporal gyrus (R)",
+      "BA": "21",
+      "extent": 250,
+      "t": 5.3807821273803711,
+      "x": 66,
+      "y": -30,
+      "z": -8
+    },
+    {
+      "sign": "Negative",
+      "region": "Insula (R)",
+      "BA": "48",
+      "extent": 481,
+      "t": -6.172511100769043,
+      "x": 40,
+      "y": -2,
+      "z": -10
+    },
+    {
+      "sign": "",
+      "region": "Postcentral gyrus (L)",
+      "BA": "4",
+      "extent": 1155,
+      "t": -5.8549919128417969,
+      "x": -36,
+      "y": -30,
+      "z": 68
+    },
+    {
+      "sign": "",
+      "region": "Middle cingulate \\& paracingulate gyri (L)",
+      "BA": "24",
+      "extent": 487,
+      "t": -5.6723136901855469,
+      "x": -2,
+      "y": 4,
+      "z": 40
+    },
+    {
+      "sign": "",
+      "region": "Middle temporal gyrus (L)",
+      "BA": "37",
+      "extent": 455,
+      "t": -5.6626472473144531,
+      "x": -46,
+      "y": -60,
+      "z": 2
+    },
+    {
+      "sign": "",
+      "region": "Supramarginal gyrus (L)",
+      "BA": "48",
+      "extent": 628,
+      "t": -5.5504236221313477,
+      "x": -50,
+      "y": -28,
+      "z": 20
+    },
+    {
+      "sign": "",
+      "region": "Middle temporal gyrus (R)",
+      "BA": "37",
+      "extent": 334,
+      "t": -5.3008198738098145,
+      "x": 52,
+      "y": -70,
+      "z": 12
+    },
+    {
+      "sign": "",
+      "region": "Postcentral gyrus (R)",
+      "BA": "4",
+      "extent": 637,
+      "t": -5.0177507400512695,
+      "x": 56,
+      "y": -14,
+      "z": 52
+    }
+  ],
+  "min_cluster_extent": 249.99999999999997,
+  "latex": "bspm_extract_clusters(/n/netscratch/gershman_lab/Everyone/mtomov13/repro/CON/glmOutput/model163/con3/spmT_0001.nii, 0.001000, +/-, 0.050000, 20, 1)\n  Columns 1 through 5\n\n    {'Positive'}    {'Frontal_Mid_2_R'  }    {[1577]}    {[10.6757]}    {[ 46]}\n    {0x0 double}    {'Frontal_Mid_2_L'  }    {[ 659]}    {[ 8.0830]}    {[-40]}\n    {0x0 double}    {'Frontal_Inf_Tri_L'}    {[ 513]}    {[ 7.4802]}    {[-40]}\n    {0x0 double}    {'Angular_R'        }    {[2022]}    {[ 6.5843]}    {[ 54]}\n    {0x0 double}    {'Frontal_Sup_2_R'  }    {[1216]}    {[ 6.5436]}    {[ 34]}\n    {0x0 double}    {'Location not i...'}    {[ 426]}    {[ 6.0850]}    {[  2]}\n    {0x0 double}    {'Angular_L'        }    {[ 809]}    {[ 5.7485]}    {[-42]}\n    {0x0 double}    {'Temporal_Mid_R'   }    {[ 250]}    {[ 5.3808]}    {[ 66]}\n    {'Negative'}    {'Insula_R'         }    {[ 481]}    {[-6.1725]}    {[ 40]}\n    {0x0 double}    {'Postcentral_L'    }    {[1155]}    {[-5.8550]}    {[-36]}\n    {0x0 double}    {'Cingulate_Mid_L'  }    {[ 487]}    {[-5.6723]}    {[ -2]}\n    {0x0 double}    {'Temporal_Mid_L'   }    {[ 455]}    {[-5.6626]}    {[-46]}\n    {0x0 double}    {'SupraMarginal_L'  }    {[ 628]}    {[-5.5504]}    {[-50]}\n    {0x0 double}    {'Temporal_Mid_R'   }    {[ 334]}    {[-5.3008]}    {[ 52]}\n    {0x0 double}    {'Postcentral_R'    }    {[ 637]}    {[-5.0178]}    {[ 56]}\n\n  Columns 6 through 7\n\n    {[ 14]}    {[ 50]}\n    {[ 58]}    {[ 10]}\n    {[ 24]}    {[ 28]}\n    {[-58]}    {[ 30]}\n    {[ 62]}    {[  0]}\n    {[ 36]}    {[ 46]}\n    {[-68]}    {[ 50]}\n    {[-30]}    {[ -8]}\n    {[ -2]}    {[-10]}\n    {[-30]}    {[ 68]}\n    {[  4]}    {[ 40]}\n    {[-60]}    {[  2]}\n    {[-28]}    {[ 20]}\n    {[-70]}    {[ 12]}\n    {[-14]}    {[ 52]}\n\nPositive & Middle frontal gyrus (R) & 9 & 1577 & 10.676 & 46 14 50 \\\\\n & Middle frontal gyrus (L) & 46 & 659 & 8.083 & -40 58 10 \\\\\n & IFG pars triangularis (L) & 48 & 513 & 7.480 & -40 24 28 \\\\\n & Angular gyrus (R) & 39 & 2022 & 6.584 & 54 -58 30 \\\\\n & Superior frontal gyrus, dorsolateral (R) & 10 & 1216 & 6.544 & 34 62 0 \\\\\n &  &  & 426 & 6.085 & 2 36 46 \\\\\n & Angular gyrus (L) & 39 & 809 & 5.748 & -42 -68 50 \\\\\n & Middle temporal gyrus (R) & 21 & 250 & 5.381 & 66 -30 -8 \\\\\nNegative & Insula (R) & 48 & 481 & -6.173 & 40 -2 -10 \\\\\n & Postcentral gyrus (L) & 4 & 1155 & -5.855 & -36 -30 68 \\\\\n & Middle cingulate \\& paracingulate gyri (L) & 24 & 487 & -5.672 & -2 4 40 \\\\\n & Middle temporal gyrus (L) & 37 & 455 & -5.663 & -46 -60 2 \\\\\n & Supramarginal gyrus (L) & 48 & 628 & -5.550 & -50 -28 20 \\\\\n & Middle temporal gyrus (R) & 37 & 334 & -5.301 & 52 -70 12 \\\\\n & Postcentral gyrus (R) & 4 & 637 & -5.018 & 56 -14 52 \\\\\n",
+  "generated": "2026-12-16T09:07:03",
+  "behav_source": "bids"
+}

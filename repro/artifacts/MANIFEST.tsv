@@ -1,0 +1,8 @@
+file	size_bytes	sha256	produced_by	used_by
+artifacts/results/correlate_classifier_with_behavior_3.mat	983	e285e055ba422a466cc42bf16683c35909937ba850fc6ae81be337f9e24d1202	correlate_classifier_with_behavior_3.m (original repo)	Fig 6B/C, Table 5 r/p (default; FIG6_SOURCE=recomputed)
+artifacts/results/fit_params_results_flat_collins_25nstarts_Q0.mat	64855	9b4f6511c7a69a900f67f36d3b1e24eaa379251ae7cee4b80c9c9a4068646321	fit_params.m (repro fit flat_collins)	Table 1 Simple RL
+artifacts/results/fit_params_results_M1M2M1_25nstarts_tau_w0.mat	64721	f9cad2379fbf6d7c2cca09f3f738ba3aa7da6e62b92e009cb81d030fc7a8bcc7	fit_params.m (fit.sh; repro fit M1M2M1)	Figs 3,4,6B/C; GLMs 163/165 regressors; Table 1
+artifacts/results/fit_params_results.mat	10322926	600755e8b9847e5df97629ed9fa004f982c0d5cf23e81b20ac602f0b92df5550	fit_params.m (early fits; original repo)	show_figure legacy cases
+artifacts/results/fit_params_results_q_learning_2_25nstarts.mat	64849	b9fa43a55b9249421ca776d1fcfa6ddb5714d9eb1af6e830db714a1a40170503	fit_params.m (repro fit q_learning_2)	Table 1 RL+generalization
+artifacts/results/fit_params_results_simple_collins_25nstarts_0-10alpha_Q0.mat	64897	bea96136c7db67e616a3cd0eece5e7ff797504b7c5ed34d9a51b19e3efcc1d2d	fit_params.m (repro fit simple_collins)	GLM 162/161 regressors; Table 1 RL+clustering
+artifacts/results/show_figure_tab_models.mat	865985	45b328068a1fd87048f2e442539e052a3d5bd7dcec453819b58ec27a4b7aae13	show_figure('tab:models') cache (original repo)	Table 1 (default; TAB_MODELS=recompute to rebuild)
