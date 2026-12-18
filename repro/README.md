@@ -197,6 +197,28 @@ code condition "additive" = paper "irrelevant cue". EXPT subject index = positio
     subject 10 flips from GLM 2 (165, ours) to GLM 1 (163, original preprocessing) - in the direction of the paper's
     8 GLM-1 winners. The BIC code is the same; the input images decide the split.
   - `repro check` reports these 4 rows as KNOWN.
+  - **Defacing does not explain the Table 2 / extent differences.** The published T1w images are pydeface'd. To test
+    whether this matters, the T1w of the paper's 20 subjects was re-converted from the original DICOMs with the same
+    dcm2niix (v1.0.20200331) and flags but without pydeface (kept privately, deleted after the test). Everything else
+    (BOLD files, compiled binary, group mask) was identical. Preprocessing, GLMs 163/165/162/161 and BIC were then
+    rerun (`pipeline/diagnostics/deface_test/`).
+    - Defacing does move the preprocessing: the MNI -> native-EPI mapping shifts by 0.42 mm on average (per-subject
+      mean 0.09-0.75 mm, max 2.85 mm), and the normalised mean EPI correlates r = 0.94-0.999 between the two runs.
+    - But **all 20 per-subject BIC winners are identical** with and without defacing. The winner split
+      (GLM 1/2/3/4 = 163/165/162/161) is 4/5/8/3 in both, and the PXPs are identical to 4 decimals
+      (0.2261 / 0.2386 / 0.3168 / 0.2185) vs the paper's 0.4009 / 0.0993 / 0.4006 / 0.0992 (implied split 8/2/8/2).
+      Defacing changes the log-evidence differences by a median of about 3,700, while the gaps between GLMs are a median of about 309,000.
+    - The paper's proposed model (GLM 1, code 163) and the clustering comparison model (GLM 3, code 162; Collins-style
+      RL + clustering) together win 12/20 subjects here (4 + 8), with or without defacing, vs 16/20 (8 + 8) in the paper; the
+      difference is 4 subjects for which GLM 1 loses to GLM 2 (165) or GLM 4 (161).
+    - Minimum cluster extents without defacing: Table 3 250 (defaced 250, paper 211), Table 4 176 (defaced 182, paper 195).
+    - A control run (sub-10, defaced T1, same binary) reproduced the main run bit-for-bit, so every difference above
+      is due to the T1 alone.
+    - Conclusion: the per-subject GLM flips come from the BOLD inputs / preprocessing software, not from defacing.
+      On the 7 subjects whose 2016 preprocessed images survive, our winners agree with the original images in 6/7
+      either way (subject 10: 165 here, 163 on the 2016 images). What remains is the DICOM -> NIfTI conversion of the
+      BOLD data (dcm2niix vs the 2016 lab conversion) and SPM12 r6906 vs the 2016 lab SPM12 build, which this test
+      cannot separate.
 - **Tables 3-5 "minimum cluster extent" (211 / 195 / 253 in the paper; ours 250 / 182 / 177) - same rule, different maps.**
   Evidence (`pipeline/diagnostics/diag_extent.m`):
   - The number in the table legends is the third output of `bspm_cluster_correct` -> SPM's `spm_uc_clusterFDR`:
