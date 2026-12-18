@@ -1,0 +1,103 @@
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 1)] 
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 2)] 
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 5)] 
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 6)] 
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 7)] 
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 8)] 
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 9)] 
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 10)] 
+[Warning: Name is nonexistent or not a directory:
+[> In path (line 109)
+In addpath>doPathAddition (line 126)
+In addpath (line 90)
+In startup (line 11)] 
+idx   sub  | defaced  undefaced legacy  | dLME defaced (163 165 162 161)           | dLME undefaced                          
+1     01   | 163      163       163     |         0  -336866   -42644 -1388026     |         0  -339028   -46509 -1394734    
+2     02   | 163      163       163     |         0   -82067 -1000511 -1460000     |         0   -75286  -996321 -1458589    
+4     04   | 162      162       162     |   -364145   -41962        0  -342406     |   -365460   -42855        0  -351183    
+6     06   | 162      162       162     |   -239055  -111775        0  -724737     |   -238424  -114130        0  -716988    
+10    10   | 165      165       163     |   -310055        0  -476429  -617010     |   -311595        0  -477872  -618509    
+11    11   | 161      161       161     |   -401437  -373513   -96592        0     |   -403777  -377223  -106776        0    
+12    12   | 163      163       163     |         0  -374104  -162968 -1509053     |         0  -369986  -165020 -1501276    
+13    13   | 163      163       -       |         0   -19695  -318330 -1112692     |         0    -7880  -311637 -1106074    
+14    14   | 165      165       -       |   -243264        0  -578803 -1024051     |   -241567        0  -579064 -1018964    
+15    15   | 161      161       -       |   -382211  -386590   -15867        0     |   -383919  -388004   -16771        0    
+16    17   | 162      162       -       |   -656661  -500789        0 -1688991     |   -658129  -501598        0 -1686264    
+17    18   | 162      162       -       |   -219848  -100000        0 -1106582     |   -216257   -86325        0 -1082689    
+18    21   | 165      165       -       |   -241013        0  -488125  -925952     |   -240696        0  -488924  -916005    
+19    22   | 165      165       -       |   -125458        0  -631037 -1994174     |   -131324        0  -625514 -1993386    
+20    23   | 162      162       -       |   -166733  -365609        0  -962968     |   -169533  -364613        0  -956485    
+21    24   | 165      165       -       |   -170852        0  -456096 -2205464     |   -174589        0  -455263 -2204315    
+22    25   | 162      162       -       |   -646053  -725116        0  -839341     |   -517826  -716178        0  -833678    
+23    26   | 161      161       -       |   -519312  -166111  -249992        0     |   -517564  -166140  -244702        0    
+24    27   | 162      162       -       |   -294556  -278840        0 -1019839     |   -294190  -276318        0 -1016949    
+25    28   | 162      162       -       |    -23042  -133610        0  -542918     |    -15464  -137583        0  -547513    
+winner counts (163/165/162/161): defaced [4 5 8 3] | undefaced [4 5 8 3] | paper 8 2 8 2
+legacy subjects (7): defaced = legacy in 6, undefaced = legacy in 6, defaced = undefaced in 7
+all 20: defaced = undefaced winner in 20
+PXP defaced   [0.2261 0.2386 0.3168 0.2185]
+PXP undefaced [0.2261 0.2386 0.3168 0.2185]
+PXP paper     [0.4009 0.0993 0.4006 0.0992]
+|change in dLME vs GLM 163| from defacing: median 3663, max 128227 (between-GLM gaps: median 308505)
+sub   shift mean/p95/max (mm)   r(wmean EPI)
+01      0.09   0.17   0.30            0.9993
+02      0.35   0.76   1.63            0.9854
+04      0.41   0.92   1.59            0.9795
+06      0.45   1.05   1.83            0.9792
+10      0.38   0.83   1.96            0.9791
+11      0.42   0.89   1.66            0.9849
+12      0.60   1.31   2.59            0.9583
+13      0.40   0.93   2.56            0.9782
+14      0.39   0.82   1.86            0.9859
+15      0.23   0.49   0.67            0.9934
+17      0.28   0.50   0.79            0.9943
+18      0.63   1.17   2.49            0.9673
+21      0.46   1.07   2.85            0.9717
+22      0.51   1.13   2.71            0.9538
+23      0.46   1.08   1.72            0.9711
+24      0.34   0.77   1.92            0.9863
+25      0.57   1.20   2.50            0.9616
+26      0.28   0.90   2.45            0.9929
+27      0.46   1.07   1.99            0.9738
+28      0.75   1.48   2.56            0.9431
+control sub-10 (defaced T1, same binary as undefaced run): max shift 0.0000 mm, max |swurun001 diff| 0
+GLM 163 con1 (KL_structures)                               FWHM [5.97 5.80 5.53] vox  resels   1043  k_crit 159  observed min surviving cluster 323
+GLM 163 con2 (KL_weights)                                  FWHM [6.09 5.99 5.58] vox  resels    981  k_crit 166  observed min surviving cluster 193
+GLM 163 con3 (KL_structures - KL_weights)                  FWHM [5.98 5.81 5.53] vox  resels   1041  k_crit 159  observed min surviving cluster 250
+GLM 162 con1 (KL_clusters)                                 FWHM [5.93 5.83 5.53] vox  resels   1044  k_crit 158  observed min surviving cluster 1650
+GLM 162 con2 (PEs)                                         FWHM [6.15 6.07 5.71] vox  resels    937  k_crit 172  observed min surviving cluster 225
+GLM 162 con3 (KL_clusters - PEs)                           FWHM [6.01 5.91 5.62] vox  resels   1001  k_crit 164  observed min surviving cluster 176
+paper: Table 3 (GLM 163 KL_structures - KL_weights) 211; Table 4 (GLM 162 KL_clusters - PEs) 195; Table 5 (RSA) 253
+SUMMARY_DONE
